@@ -1,0 +1,19 @@
+Package: wetlandR
+Title: Automated Spatial Verification of Wetland Presence
+Version: 0.0.0.9000
+Authors@R: 
+    person("Hadden", "Carlberg", , "carl2320@vandals.uidaho.edu", role = c("aut", "cre"))
+Description: Automates spatial data ingestion from national public APIs (NWI, gSSURGO, 3DEP, NLCD) to verify wetland presence based on mapped/predicted hydric soils, hydrophytic vegetation, and saturation/inundation.
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.2
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    dplyr,
+    httr2,
+    jsonlite,
+    sf (>= 1.0-0),
+    terra (>= 1.7-0)
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
